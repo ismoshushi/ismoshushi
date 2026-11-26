@@ -10,6 +10,9 @@
 - Email: ismoshushi@gmail.com
 - X: [moshushi](https://x.com/idsahm)
 
+## How to Sponsor Me
+ [https://afdian.com/a/moshushi](https://afdian.com/a/moshushi)
+
 ## 📖 AI魔法宝典 持续更新
 https://pan.quark.cn/s/c9b32a18fdc2
 
